@@ -6,6 +6,7 @@ This project consists of a simple SoC. It involves a RISC-V CPU core connected t
 <div align="center">
   <img src="https://github.com/user-attachments/assets/8e468f6c-66ab-46a4-bf49-81f9fc4c9eef" width="350" alt="Atari Breakout">
   <img src="https://github.com/user-attachments/assets/be986a2d-4773-46c3-a6cb-a2746a35ae52" width="350" alt="Rectangles">
+  <p><em>Atari Breakout and graphics rendering tests running on the Basys 3 FPGA, with output displayed over VGA.</em></p>
 </div>
 
 ## Design and Architecture
