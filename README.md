@@ -3,7 +3,7 @@
 ## Introduction
 This project consists of a simple SoC. It involves a RISC-V CPU core connected to a custom graphics pipeline and is capable of running simple games, like Atari Breakout, on a VGA graphics display. 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/7810dc13-bf9b-44e3-a8b6-189d100440a7" width="600">
+  <img src="./atari.jpeg" width="600">
   <br>
   <em>RISC-V SoC running a game on a VGA graphics display.</em>
 </p>
