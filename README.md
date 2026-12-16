@@ -2,11 +2,8 @@
 
 ## Introduction
 This project consists of a simple SoC. It involves a RISC-V CPU core connected to a custom graphics pipeline and is capable of running simple games, like Atari Breakout, on a VGA graphics display. 
-<p align="center">
-  <img src="./atari.jpeg" width="600">
-  <br>
-  <em>RISC-V SoC running a game on a VGA graphics display.</em>
-</p>
+<img width="4284" height="5712" alt="atari" src="https://github.com/user-attachments/assets/8e468f6c-66ab-46a4-bf49-81f9fc4c9eef" />
+
 
 ## Design and Architecture
 The RISC-V CPU uses a standard 5 stage pipeline and a word-aligned data memory. It follows a modular design in which each stage can be broken down further. It also includes a hazard unit implementation to automatically stall or forward data to automatically handle pipeline hazards without needing to put nops into the instruction memory. 
