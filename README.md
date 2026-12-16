@@ -1,3 +1,4 @@
+
 # retro-v
 
 ## Introduction
@@ -11,6 +12,10 @@ This project consists of a simple SoC. It involves a RISC-V CPU core connected t
 
 ## Design and Architecture
 The RISC-V CPU uses a standard 5 stage pipeline and a word-aligned data memory. It follows a modular design in which each stage can be broken down further. It also includes a hazard unit implementation to automatically stall or forward data to automatically handle pipeline hazards without needing to put nops into the instruction memory. 
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/e976afd0-7056-4ba7-9417-b06be3d326af"  width="1207" height="678" alt="SoC Architecture">
+</div>
 
 ## Verification
 The verification for this project consists of several self checking test benches that are modeled after UVM, along with a regression test suite that involves putting a test program (sequence of instructions) into instruction memory, running it on FPGA hardware, and validating the results on the graphics display.
