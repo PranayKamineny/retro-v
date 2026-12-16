@@ -1,5 +1,4 @@
 # retro-v
-Simple SoC consisting of RISC-V CPU with custom graphics pipeline and verification environments. See README for more. 
 
 ## Introduction
 This project consists of a simple SoC. It involves a RISC-V CPU core connected to a custom graphics pipeline and is capable of running simple games, like Atari Breakout, on a VGA graphics display. 
