@@ -281,6 +281,21 @@ package fifo_tb_pkg;
                 bins write_to_idle = (1 => 0);
             }
             
+            cp_wr_when_full: coverpoint (vif.wr_en && vif.full) {
+                bins hit = {1};
+            }
+
+            cp_wr_when_empty: coverpoint (vif.wr_en && vif.empty) {
+                bins hit = {1};
+            }
+
+            cp_rd_when_full: coverpoint (vif.rd_en && vif.full) {
+                bins hit = {1};
+            }
+
+            cp_rd_when_empty: coverpoint (vif.rd_en && vif.empty) {
+                bins hit = {1};
+            }
             
             cp_opcodes: coverpoint vif.data_in[63:60] {
                 bins pixel = {4'b0001};
