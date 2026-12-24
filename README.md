@@ -14,8 +14,11 @@ This project consists of a simple SoC. It involves a RISC-V CPU core connected t
 The RISC-V CPU uses a standard 5 stage pipeline and a word-aligned data memory. It follows a modular design in which each stage can be broken down further. It also includes a hazard detection and forwarding unit implementation that automatically handles data hazards by inserting pipeline stalls when necessary and forwarding data between pipeline stages when possible. 
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/e976afd0-7056-4ba7-9417-b06be3d326af"  width="1207" height="678" alt="SoC Architecture">
+  <img src="https://github.com/user-attachments/assets/322a82ba-f476-465c-a9b4-0f720642e723"  width="1207" height="678" alt="SoC Architecture">
 </div>
+
+<img width="2162" height="901" alt="soc_architecture" src="https://github.com/user-attachments/assets/322a82ba-f476-465c-a9b4-0f720642e723" />
+
 
 The graphics pipeline is controlled through store instructions. When a store instruction has an address greater than or equal to 0x4000_0000 (which needs to be constructed with load upper immediate), then the command is forwarded to the command interface. Each store instruction will set part of the graphics command, such as the opcode, x/y positions, color, etc. based on the specific address that's written to. Once all store instructions are written, the command is packed and forwarded to the FIFO, which is then dispatched to the rasterizer FSM. These steps are copied below.
 
