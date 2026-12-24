@@ -29,7 +29,11 @@ The rasterizer FSM essentially takes in the 64-bit graphics command from the FIF
 ## Verification
 The verification for this project consists of several self checking test benches that are modeled after UVM, along with a regression test suite that involves putting a test program (sequence of instructions) into instruction memory, running it on FPGA hardware, and validating the results on the graphics display.
 
-The components that were tested using UVM-like self-checking testbenches were the AXI-Lite protocol interface, the FIFO, and the rasterizer finite state machine. These test benches were written using class-based SystemVerilog because they were intended to be reusable by implementing classes like a driver, monitor, scoreboard, and golden reference model. The types of transactions could be modified by overriding the base transaction class, and the test bench functionality would not be compromised. Functional coverage was also collected based on the instruction types that were hit during testing, as well as certain corner cases. 
+The components that were tested using UVM-like self-checking testbenches were the AXI-Lite protocol interface, the FIFO, and the rasterizer finite state machine. These test benches were written using class-based SystemVerilog because they were intended to be reusable by implementing classes like a driver, monitor, scoreboard, and golden reference model. The types of transactions could be modified by overriding the base transaction class, and the test bench functionality would not be compromised. Functional coverage was also collected based on the instruction types that were hit during testing, as well as certain corner cases.
+
+<div align="center">
+  <img width="1007" height="854" alt="tb_architecture" src="https://github.com/user-attachments/assets/fdbd1e55-b945-479e-b16a-c123813a2981" />
+</div>
 
 ### AXI-Lite Testing Strategy
 AXI-Lite is a simple bus protocol that was used as a one-way write path in this design. It was used to write from the axi_master_wrapper module (just an AXI-Lite wrapper around the CPU) to the cmd_interface_axi module (graphics command interface that served as an AXI-Lite slave). Earlier in the design process, the same AXI-Lite write path was also used to write pixels directly to a modified frame buffer. Since all the use cases for AXI-Lite are writes, only that one-way write path was verified with this self-checking test bench. 
