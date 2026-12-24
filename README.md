@@ -32,7 +32,7 @@ The verification for this project consists of several self checking test benches
 The components that were tested using UVM-like self-checking testbenches were the AXI-Lite protocol interface, the FIFO, and the rasterizer finite state machine. These test benches were written using class-based SystemVerilog because they were intended to be reusable by implementing classes like a driver, monitor, scoreboard, and golden reference model. The types of transactions could be modified by overriding the base transaction class, and the test bench functionality would not be compromised. Functional coverage was also collected based on the instruction types that were hit during testing, as well as certain corner cases.
 
 <div align="center">
-  <img width="1007" height="854" alt="tb_architecture" src="https://github.com/user-attachments/assets/fdbd1e55-b945-479e-b16a-c123813a2981" />
+  <img width="600" alt="tb_architecture" src="https://github.com/user-attachments/assets/fdbd1e55-b945-479e-b16a-c123813a2981" />
 </div>
 
 ### AXI-Lite Testing Strategy
